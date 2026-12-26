@@ -1,0 +1,16 @@
+{
+  "name": "مطعم ومطبخ الملكي — النصيرات",
+  "short_name": "الملكي",
+  "description": "مطعم ومطبخ الملكي - النصيرات، شارع صلاح الدين. مشاوي، أكلات شعبية، شاورما، حلويات.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060505",
+  "theme_color": "#f4c414",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "logo.jpg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any" },
+    { "src": "logo.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
